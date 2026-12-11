@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NatorMail</string>
+    <string name="reader_title">Message</string>
+    <string name="addresses_title">Addresses &amp; Bulk</string>
+    <string name="settings_title">Settings &amp; Diagnostics</string>
+
+    <!-- Bottom Navigation / Rail -->
+    <string name="nav_inbox">Inbox</string>
+    <string name="nav_addresses">Addresses</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Core states & accessibility -->
+    <string name="offline_banner_message">Offline — showing locally cached history</string>
+    <string name="state_loading_description">Loading content</string>
+    <string name="inbox_empty_title">Inbox is empty</string>
+    <string name="inbox_empty_description">Copy your address and wait for incoming messages or verification codes.</string>
+    <string name="inbox_no_address_title">Ready for a disposable address</string>
+    <string name="inbox_no_address_description">Pick a style above and tap New address to start receiving emails and OTP codes.</string>
+    <string name="inbox_no_address_placeholder">No active address yet</string>
+    <string name="inbox_active_address_label">Active disposable address</string>
+    <string name="inbox_messages_header">Incoming messages (%1$d)</string>
+    <string name="otp_detected_label">Detected verification code</string>
+
+    <!-- Address types -->
+    <string name="type_plus_gmail">+Gmail</string>
+    <string name="type_dot_gmail">.Gmail</string>
+    <string name="type_googlemail">GoogleMail</string>
+    <string name="type_domain">Domain</string>
+    <string name="type_ten_minute">10-Min</string>
+
+    <!-- Live watch -->
+    <string name="watch_status_active">Live watch active (every %1$ds)</string>
+    <string name="watch_status_paused">Live watch paused</string>
+    <string name="action_watch_pause">Pause</string>
+    <string name="action_watch_resume">Watch</string>
+
+    <!-- Message tags & fallbacks -->
+    <string name="unknown_sender">Unknown sender</string>
+    <string name="no_subject">(No subject)</string>
+    <string name="tag_otp_prefix">OTP: %1$s</string>
+    <string name="tag_locked_message">Locked (&gt;24h)</string>
+    <string name="tag_cached_locally">Cached</string>
+
+    <!-- Reader -->
+    <string name="reader_from_format">From: %1$s</string>
+    <string name="reader_served_from_cache">Loaded from local offline cache</string>
+    <string name="reader_mode_clean_text">Clean text</string>
+    <string name="reader_mode_sandboxed_html">Sandboxed HTML</string>
+    <string name="reader_sandbox_notice">Isolated view — JavaScript and network loads disabled</string>
+    <string name="reader_empty_body">This message has no readable text content.</string>
+
+    <!-- Addresses & Bulk -->
+    <string name="addresses_tab_history">Saved history</string>
+    <string name="addresses_tab_bulk">Bulk generator</string>
+    <string name="addresses_empty_title">No saved addresses yet</string>
+    <string name="addresses_empty_description">Addresses you generate in Inbox or Bulk mode are saved locally so you can switch back anytime.</string>
+    <string name="addresses_active_badge">Active</string>
+    <string name="bulk_count_label">Address count (1–100)</string>
+    <string name="bulk_types_label">Address styles</string>
+    <string name="bulk_results_header">Generated addresses (%1$d)</string>
+
+    <!-- Settings -->
+    <string name="settings_section_api">API &amp; Session</string>
+    <string name="settings_base_url_label">API Base URL</string>
+    <string name="settings_poll_interval_label">Auto-poll interval (3–120 sec)</string>
+    <string name="settings_cookie_label">Session Cookie (optional fallback)</string>
+    <string name="settings_cookie_placeholder">XSRF-TOKEN=...; gmailnator_session=...</string>
+    <string name="settings_hide_ads_title">Hide fake ad rows (ADSVPN)</string>
+    <string name="settings_hide_ads_subtitle">Filters promotional placeholder rows from inbox lists</string>
+    <string name="settings_empty_inbox_title">Prefer empty inbox on generate</string>
+    <string name="settings_empty_inbox_subtitle">Retries up to 8 times to pick an unused mailbox</string>
+    <string name="settings_unlocked_only_title">Hide locked messages (&gt;24h)</string>
+    <string name="settings_unlocked_only_subtitle">Only display active, readable messages in the inbox</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="theme_mode_system">System</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="settings_dynamic_color_title">Material You dynamic color</string>
+    <string name="settings_dynamic_color_subtitle">Match device wallpaper palette on Android 12+</string>
+    <string name="settings_ping_success_summary">Reachable • %1$d ms • Inbox check: %2$d msgs</string>
+
+    <!-- Dialogs -->
+    <string name="clean_inbox_dialog_title">Clean unlocked messages?</string>
+    <string name="clean_inbox_dialog_body">Deletes all unlocked messages from this inbox on the server and removes them from local cache.</string>
+    <string name="delete_message_dialog_title">Delete this message?</string>
+    <string name="delete_message_dialog_body">This message will be permanently removed from the server and local cache.</string>
+    <string name="delete_address_dialog_title">Remove saved address?</string>
+    <string name="delete_address_dialog_body">Removes this address and its cached messages from local device history.</string>
+
+    <!-- Errors -->
+    <string name="error_offline_title">You are offline</string>
+    <string name="error_offline_description">Reconnect to generate addresses or fetch new messages. Previously opened messages remain readable offline.</string>
+    <string name="error_challenge_title">Blocked or non-JSON response</string>
+    <string name="error_challenge_description">The server returned a challenge page instead of JSON. Retry or provide a Session Cookie in Settings.</string>
+    <string name="error_rate_limited_title">Rate limit reached</string>
+    <string name="error_rate_limited_description">Too many requests were sent (HTTP 429/5xx). Wait a moment and retry, or increase the poll interval.</string>
+    <string name="error_not_found_title">Message not found</string>
+    <string name="error_not_found_description">This message may have expired or already been deleted from the server.</string>
+    <string name="error_network_title">Connection interrupted</string>
+    <string name="error_network_description">Could not reach the Emailnator server in time. Check your connection and retry.</string>
+    <string name="error_api_title">Server request failed</string>
+    <string name="error_api_description">The API returned an unexpected error. Retry or check Base URL in Settings.</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_address_copied">Address copied to clipboard</string>
+    <string name="snackbar_otp_copied">Code copied: %1$s</string>
+    <string name="snackbar_address_generated">Generated a fresh address</string>
+    <string name="snackbar_address_extended">Extended address by +10 minutes</string>
+    <string name="snackbar_inbox_cleaned">Deleted %1$d of %2$d messages</string>
+    <string name="snackbar_new_otp_arrived">New verification code arrived: %1$s</string>
+    <string name="snackbar_bulk_generated">Generated %1$d addresses</string>
+    <string name="snackbar_bulk_copied">Copied %1$d addresses</string>
+    <string name="snackbar_address_deleted">Address removed from local history</string>
+    <string name="snackbar_settings_saved">Settings saved</string>
+    <string name="snackbar_ping_ok">Server reachable in %1$d ms</string>
+
+    <!-- Actions -->
+    <string name="action_generate_address">New address</string>
+    <string name="action_generate_bulk_count">Generate %1$d addresses</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_copy_all">Copy all</string>
+    <string name="action_extend_ten_min">+10m</string>
+    <string name="action_clean_inbox">Clean inbox</string>
+    <string name="action_clean_confirm">Clean</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_refresh_inbox">Refresh inbox</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_copy_otp">Copy code</string>
+    <string name="action_save_settings">Save changes</string>
+    <string name="action_reset_default">Reset</string>
+    <string name="action_run_ping">Run connectivity Ping</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_refresh">Refresh</string>
+    <string name="cd_delete_message">Delete message</string>
+    <string name="cd_copy_address">Copy address</string>
+    <string name="cd_delete_address">Remove address</string>
+</resources>

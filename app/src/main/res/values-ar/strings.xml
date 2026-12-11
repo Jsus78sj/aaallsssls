@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NatorMail</string>
+    <string name="reader_title">قراءة الرسالة</string>
+    <string name="addresses_title">العناوين والجماعي</string>
+    <string name="settings_title">الإعدادات والفحص</string>
+
+    <!-- Bottom Navigation / Rail -->
+    <string name="nav_inbox">الصندوق</string>
+    <string name="nav_addresses">العناوين</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Core states & accessibility -->
+    <string name="offline_banner_message">لا يوجد اتصال — عرض السجل المحفوظ محلياً</string>
+    <string name="state_loading_description">جارٍ تحميل المحتوى</string>
+    <string name="inbox_empty_title">صندوق الوارد فارغ</string>
+    <string name="inbox_empty_description">انسخ العنوان واستخدمه للتسجيل، وستصل الرسائل ورموز التحقق هنا تلقائياً.</string>
+    <string name="inbox_no_address_title">جاهز لتوليد بريد مؤقت</string>
+    <string name="inbox_no_address_description">اختر نوع البريد أعلاه واضغط على بريد جديد لاستقبال الرسائل ورموز التحقق فوراً.</string>
+    <string name="inbox_no_address_placeholder">لا يوجد بريد نشط بعد</string>
+    <string name="inbox_active_address_label">البريد النشط الآن</string>
+    <string name="inbox_messages_header">الرسائل الواردة (%1$d)</string>
+    <string name="otp_detected_label">رمز التحقق المستخرج</string>
+
+    <!-- Address types -->
+    <string name="type_plus_gmail">+Gmail</string>
+    <string name="type_dot_gmail">.Gmail</string>
+    <string name="type_googlemail">GoogleMail</string>
+    <string name="type_domain">نطاق خاص</string>
+    <string name="type_ten_minute">10 دقائق</string>
+
+    <!-- Live watch -->
+    <string name="watch_status_active">المراقبة الحية نشطة (كل %1$d ثوانٍ)</string>
+    <string name="watch_status_paused">المراقبة الحية متوقفة</string>
+    <string name="action_watch_pause">إيقاف</string>
+    <string name="action_watch_resume">تشغيل</string>
+
+    <!-- Message tags & fallbacks -->
+    <string name="unknown_sender">مرسل غير معروف</string>
+    <string name="no_subject">(بدون موضوع)</string>
+    <string name="tag_otp_prefix">OTP: %1$s</string>
+    <string name="tag_locked_message">مقفل (+24 ساعة)</string>
+    <string name="tag_cached_locally">محفوظ محلياً</string>
+
+    <!-- Reader -->
+    <string name="reader_from_format">المرسل: %1$s</string>
+    <string name="reader_served_from_cache">معروض من الذاكرة المحلية دون اتصال</string>
+    <string name="reader_mode_clean_text">نص نظيف</string>
+    <string name="reader_mode_sandboxed_html">معاينة HTML</string>
+    <string name="reader_sandbox_notice">عرض معزول — تم تعطيل JavaScript والتحميل الخارجي</string>
+    <string name="reader_empty_body">لا يوجد نص مقروء داخل هذه الرسالة.</string>
+
+    <!-- Addresses & Bulk -->
+    <string name="addresses_tab_history">السجل المحفوظ</string>
+    <string name="addresses_tab_bulk">توليد جماعي</string>
+    <string name="addresses_empty_title">لا توجد عناوين محفوظة بعد</string>
+    <string name="addresses_empty_description">العناوين التي تولّدها من الصندوق أو التوليد الجماعي تُحفظ محلياً للعودة إليها في أي وقت.</string>
+    <string name="addresses_active_badge">نشط</string>
+    <string name="bulk_count_label">عدد العناوين (1–100)</string>
+    <string name="bulk_types_label">أنواع العناوين</string>
+    <string name="bulk_results_header">العناوين المولّدة (%1$d)</string>
+
+    <!-- Settings -->
+    <string name="settings_section_api">الخادم والجلسة</string>
+    <string name="settings_base_url_label">رابط الخادم (Base URL)</string>
+    <string name="settings_poll_interval_label">فاصل التحديث التلقائي (3–120 ثانية)</string>
+    <string name="settings_cookie_label">Session Cookie (اختياري للحماية)</string>
+    <string name="settings_cookie_placeholder">XSRF-TOKEN=...; gmailnator_session=...</string>
+    <string name="settings_hide_ads_title">إخفاء الإعلانات الوهمية (ADSVPN)</string>
+    <string name="settings_hide_ads_subtitle">يخفي الصف الإعلاني الترويجي تلقائياً من قائمة الرسائل</string>
+    <string name="settings_empty_inbox_title">فحص خلو الصندوق عند التوليد</string>
+    <string name="settings_empty_inbox_subtitle">يعيد المحاولة حتى 8 مرات لاختيار بريد فارغ</string>
+    <string name="settings_unlocked_only_title">إخفاء الرسائل المقفلة (+24 ساعة)</string>
+    <string name="settings_unlocked_only_subtitle">يعرض الرسائل النشطة القابلة للقراءة فقط</string>
+    <string name="settings_section_appearance">المظهر</string>
+    <string name="theme_mode_system">النظام</string>
+    <string name="theme_mode_light">فاتح</string>
+    <string name="theme_mode_dark">داكن</string>
+    <string name="settings_dynamic_color_title">الألوان الديناميكية (Material You)</string>
+    <string name="settings_dynamic_color_subtitle">مطابقة ألوان خلفية الجهاز على Android 12 فأحدث</string>
+    <string name="settings_ping_success_summary">الاتصال سليم • %1$d ms • فحص الصندوق: %2$d رسائل</string>
+
+    <!-- Dialogs -->
+    <string name="clean_inbox_dialog_title">تنظيف الرسائل غير المقفلة؟</string>
+    <string name="clean_inbox_dialog_body">سيتم حذف جميع الرسائل غير المقفلة من هذا الصندوق على الخادم ومن الذاكرة المحلية.</string>
+    <string name="delete_message_dialog_title">حذف هذه الرسالة؟</string>
+    <string name="delete_message_dialog_body">سيتم حذف الرسالة نهائياً من الخادم ومن السجل المحلي.</string>
+    <string name="delete_address_dialog_title">إزالة العنوان المحفوظ؟</string>
+    <string name="delete_address_dialog_body">سيتم حذف هذا العنوان ورسائله المخزّنة من السجل المحلي على الجهاز.</string>
+
+    <!-- Errors -->
+    <string name="error_offline_title">لا يوجد اتصال بالإنترنت</string>
+    <string name="error_offline_description">أعد الاتصال لتوليد عناوين أو جلب رسائل جديدة. تبقى الرسائل المفتوحة سابقاً متاحة للقراءة أوفلاين.</string>
+    <string name="error_challenge_title">تعذر قراءة استجابة الخادم</string>
+    <string name="error_challenge_description">أعاد الخادم صفحة حماية غير JSON. أعد المحاولة أو أضف Session Cookie من الإعدادات.</string>
+    <string name="error_rate_limited_title">تجاوز حد الطلبات</string>
+    <string name="error_rate_limited_description">تم إرسال طلبات كثيرة (HTTP 429/5xx). انتظر قليلاً ثم أعد المحاولة أو زد فاصل التحديث.</string>
+    <string name="error_not_found_title">الرسالة غير موجودة</string>
+    <string name="error_not_found_description">قد تكون هذه الرسالة قد انتهت صلاحيتها أو حُذفت مسبقاً من الخادم.</string>
+    <string name="error_network_title">انقطع الاتصال بالخادم</string>
+    <string name="error_network_description">تعذر الوصول إلى خادم Emailnator في الوقت المحدد. تحقق من الشبكة وأعد المحاولة.</string>
+    <string name="error_api_title">فشل طلب الخادم</string>
+    <string name="error_api_description">أعاد الخادم خطأً غير متوقع. أعد المحاولة أو راجع Base URL في الإعدادات.</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_address_copied">تم نسخ العنوان إلى الحافظة</string>
+    <string name="snackbar_otp_copied">تم نسخ الرمز: %1$s</string>
+    <string name="snackbar_address_generated">تم توليد بريد مؤقت جديد</string>
+    <string name="snackbar_address_extended">تم تمديد الصلاحية +10 دقائق</string>
+    <string name="snackbar_inbox_cleaned">تم حذف %1$d من أصل %2$d رسالة</string>
+    <string name="snackbar_new_otp_arrived">وصل رمز تحقق جديد: %1$s</string>
+    <string name="snackbar_bulk_generated">تم توليد %1$d عنواناً</string>
+    <string name="snackbar_bulk_copied">تم نسخ %1$d عنواناً</string>
+    <string name="snackbar_address_deleted">تمت إزالة العنوان من السجل المحلي</string>
+    <string name="snackbar_settings_saved">تم حفظ الإعدادات</string>
+    <string name="snackbar_ping_ok">الخادم متاح خلال %1$d ms</string>
+
+    <!-- Actions -->
+    <string name="action_generate_address">بريد جديد</string>
+    <string name="action_generate_bulk_count">توليد %1$d عنوان</string>
+    <string name="action_copy">نسخ</string>
+    <string name="action_copy_all">نسخ الكل</string>
+    <string name="action_extend_ten_min">+10 د</string>
+    <string name="action_clean_inbox">تنظيف الكل</string>
+    <string name="action_clean_confirm">تنظيف</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_refresh_inbox">تحديث الصندوق</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_open_settings">فتح الإعدادات</string>
+    <string name="action_copy_otp">نسخ الرمز</string>
+    <string name="action_save_settings">حفظ التعديلات</string>
+    <string name="action_reset_default">استعادة الافتراضي</string>
+    <string name="action_run_ping">اختبار الاتصال (Ping)</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_navigate_back">رجوع</string>
+    <string name="cd_refresh">تحديث</string>
+    <string name="cd_delete_message">حذف الرسالة</string>
+    <string name="cd_copy_address">نسخ العنوان</string>
+    <string name="cd_delete_address">إزالة العنوان</string>
+</resources>
